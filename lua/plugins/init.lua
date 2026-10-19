@@ -14,6 +14,7 @@ require("plugins.ui")
 require("plugins.rest")
 require("plugins.diagnostics")
 require("plugins.csv")
+require("plugins.hex")
 
 require("plugins.rust")
 require("plugins.sql")

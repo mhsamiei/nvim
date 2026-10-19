@@ -168,3 +168,19 @@ add_executable(
     src/main.cpp
 )
 ```
+
+## for Hex/binary file
+
+need to `xxd` tools
+
+```
+sudo apt install xxd
+```
+
+for this library use this command
+
+```
+:HexDump        -- switch to hex view
+:HexAssemble    -- go back to normal view
+:HexToggle      -- switch back and forth
+```
