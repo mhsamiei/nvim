@@ -1,6 +1,8 @@
 require("plugins.web-devicons")
 require("plugins.treesitter")
 require("plugins.telescope")
+require("plugins.surround")
+require("plugins.bigfile")
 
 -- blink must load before anything that explicitly requires it
 require("plugins.completion")
