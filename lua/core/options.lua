@@ -114,6 +114,7 @@ opt.timeoutlen = 400
 -- =========================
 
 opt.fileformats = { "unix", "dos" }
+opt.autoread = true
 
 -- =========================
 -- Wildmenu

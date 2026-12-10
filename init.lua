@@ -18,4 +18,5 @@ package.cpath = package.cpath .. ";" .. luarocks .. "/lib/lua/5.1/?.so"
 -- Plugins
 require("core")
 require("plugins")
-require("config.explorer")
+-- require("config.explorer")
+require("config.dir")
