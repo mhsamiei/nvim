@@ -1,5 +1,20 @@
 # nvim
 
+# Install Dependensy
+```bash
+sudo apt update && sudo apt upgrade -y
+sudo apt update && sudo apt install build-essential wget curl git tmux python3
+```
+## Install from source and use binary
+- [tree-sitter-cli](https://github.com/tree-sitter/tree-sitter)
+- [luarocks](https://luarocks.github.io/luarocks/releases/)
+- [lua5.1](https://www.lua.org/ftp/lua-5.1.5.tar.gz) and [lua5.4](https://www.lua.org/ftp/lua-5.4.9.tar.gz)
+- [uv](https://github.com/astral-sh/uv)
+
+
+`after download them need to link in /usr/local/bin to use in path`
+
+
 # Formatter file
 
 - .jsonl need to install [jq](https://github.com/jqlang/jq)
@@ -9,7 +24,7 @@
 
 ## install lsp python
 
-install python package with [uv](https://github.com/astral-sh/uv)
+install python package with uv 
 
 `uv tool install basedpyright`
 `uv tool install ruff`
@@ -173,7 +188,7 @@ add_executable(
 
 need to `xxd` tools
 
-```
+```bash
 sudo apt install xxd
 ```
 

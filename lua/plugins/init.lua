@@ -20,4 +20,4 @@ require("plugins.hex")
 
 require("plugins.rust")
 require("plugins.sql")
-require("plugins.java")
+-- require("plugins.java")
