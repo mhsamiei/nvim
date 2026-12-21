@@ -267,3 +267,7 @@ sudo apt install shfmt
 
 - `npm install -g vscode-langservers-extracted`
 - formatter .jsonl [jq](https://github.com/jqlang/jq)
+
+### yaml file
+
+- `npm install -g yaml-language-server`
