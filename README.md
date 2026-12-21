@@ -1,33 +1,45 @@
 # nvim
 
 # Install Dependensy
+
 ```bash
 sudo apt update && sudo apt upgrade -y
-sudo apt update && sudo apt install build-essential wget curl git tmux python3
+sudo apt update && sudo apt install build-essential wget curl git tmux python3 unzip
 ```
+
 ## Install from source and use binary
+
 - [tree-sitter-cli](https://github.com/tree-sitter/tree-sitter)
 - [luarocks](https://luarocks.github.io/luarocks/releases/)
 - [lua5.1](https://www.lua.org/ftp/lua-5.1.5.tar.gz) and [lua5.4](https://www.lua.org/ftp/lua-5.4.9.tar.gz)
 - [uv](https://github.com/astral-sh/uv)
-
+- [rg](https://github.com/BurntSushi/ripgrep)
+- [fd](https://github.com/sharkdp/fd)
 
 `after download them need to link in /usr/local/bin to use in path`
 
+# For Rust
 
-# Formatter file
+## lsp
 
-- .jsonl need to install [jq](https://github.com/jqlang/jq)
-- .lua install [StyLua](https://github.com/JohnnyMorganz/StyLua)
+install taplo for lsp and formatter toml file
+
+`cargo install taplo-cli --locked`
+
+## dap
+
+`rustup component add rust-analyzer`
 
 # For python
 
 ## install lsp python
 
-install python package with uv 
+install python package with uv
 
-`uv tool install basedpyright`
-`uv tool install ruff`
+```bash
+uv tool install basedpyright
+uv tool install ruff
+```
 
 ## install vertual env
 
@@ -35,6 +47,41 @@ install python package with uv
 mkdir -p ~/.local/share/nvim
 uv venv ~/.local/share/nvim/python-debug
 uv pip install --python ~/.local/share/nvim/python-debug debugpy
+```
+
+# For Web/UI
+
+install [node](https://nodejs.org/en/download)
+
+## lsp
+
+```bash
+sudo npm install -g @vtsls/language-server typescript
+sudo npm install -g emmet-ls
+npm i -g @olrtg/emmet-language-server
+```
+
+## formatter
+
+`npm install --save-dev --save-exact prettier`
+
+# For Lua
+
+- lsp [lua-language-server](https://github.com/LuaLS/lua-language-server)
+- formatter [StyLua](https://github.com/JohnnyMorganz/StyLua)
+
+# For Golang
+
+## dap
+
+install [dlv](https://github.com/go-delve/delve/) to debug them
+
+## lsp
+
+```bash
+go install golang.org/x/tools/gopls@latest
+export PATH="$PATH:$(go env GOPATH)/bin"
+
 ```
 
 # For C/C++
@@ -58,10 +105,11 @@ clang-format \
 cmake \
 ninja-build \
 bear \
-gcc-arm-none-eabi
+gcc-arm-none-eabi \
+gdb
 ```
 
-## Config
+## config
 
 ### clang-format
 
@@ -79,9 +127,9 @@ BreakBeforeBraces: Attach
 
 then use `:ConformInfo` in nvim command
 
-## Example:
+## example:
 
-### STM32
+### stm32
 
 project structure
 
@@ -135,7 +183,7 @@ CompileFlags:
     - -DSTM32F401xE
 ```
 
-### Arduino project
+### arduino project
 
 project structure
 
@@ -169,7 +217,7 @@ hello_cpp/
 └── compile_commands.json
 ```
 
-#### CMake file
+#### cmake file
 
 ```
 cmake_minimum_required(VERSION 3.20)
@@ -199,3 +247,23 @@ for this library use this command
 :HexAssemble    -- go back to normal view
 :HexToggle      -- switch back and forth
 ```
+
+# Etc
+
+## open and edit another file
+
+### bash file
+
+```bash
+sudo npm install -g bash-language-server
+sudo apt install shfmt
+```
+
+### sql file
+
+`go install github.com/sqls-server/sqls@latest`
+
+### json file
+
+- `npm install -g vscode-langservers-extracted`
+- formatter .jsonl [jq](https://github.com/jqlang/jq)

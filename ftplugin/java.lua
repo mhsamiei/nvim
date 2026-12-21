@@ -27,7 +27,7 @@ vim.opt_local.formatoptions:remove({
 -- Java LSP / DAP / Test
 -- ============================================================
 
-local java = require("java")
+-- local java = require("java")
 
 -- ============================================================
 -- Build
