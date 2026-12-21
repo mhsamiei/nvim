@@ -16,18 +16,15 @@ vim.opt_local.autoindent = true
 vim.opt_local.smartindent = false
 
 vim.opt_local.cindent = false
-
-vim.opt_local.formatoptions:remove({
-	"c",
-	"r",
-	"o",
-})
+vim.opt_local.formatoptions:remove("c")
+vim.opt_local.formatoptions:remove("r")
+vim.opt_local.formatoptions:remove("o")
 
 -- ============================================================
 -- Java LSP / DAP / Test
 -- ============================================================
 
--- local java = require("java")
+local java = require("java")
 
 -- ============================================================
 -- Build

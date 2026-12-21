@@ -9,7 +9,7 @@ local general = augroup("General", {
 autocmd("TextYankPost", {
 	group = general,
 	callback = function()
-		vim.hl.on_yank()
+		vim.hl.hl_op()
 	end,
 })
 
@@ -29,11 +29,9 @@ autocmd("BufReadPost", {
 autocmd("FileType", {
 	group = general,
 	callback = function()
-		vim.opt_local.formatoptions:remove({
-			"c",
-			"r",
-			"o",
-		})
+		vim.opt_local.formatoptions:remove("c")
+		vim.opt_local.formatoptions:remove("r")
+		vim.opt_local.formatoptions:remove("o")
 	end,
 })
 

@@ -6,74 +6,74 @@ local opt = vim.opt
 -- General
 -- =========================
 
-opt.mouse = "a"
-opt.clipboard = "unnamedplus"
+vim.o.mouse = "a"
+vim.o.clipboard = "unnamedplus"
 
-opt.encoding = "utf-8"
-opt.fileencoding = "utf-8"
+vim.o.encoding = "utf-8"
+vim.o.fileencoding = "utf-8"
 
-opt.hidden = true
-opt.confirm = true
+vim.o.hidden = true
+vim.o.confirm = true
 
 -- =========================
 -- UI
 -- =========================
 
-opt.number = true
-opt.relativenumber = true
+vim.o.number = true
+vim.o.relativenumber = true
 
-opt.cursorline = true
-opt.signcolumn = "yes"
+vim.o.cursorline = true
+vim.o.signcolumn = "yes"
 
-opt.termguicolors = true
+vim.o.termguicolors = true
 
-opt.showmode = false
-opt.laststatus = 3
+vim.o.showmode = false
+vim.o.laststatus = 3
 
-opt.scrolloff = 8
-opt.sidescrolloff = 8
+vim.o.scrolloff = 8
+vim.o.sidescrolloff = 8
 
-opt.cmdheight = 1
+vim.o.cmdheight = 1
 
 -- =========================
 -- Indentation
 -- =========================
 
-opt.expandtab = true
-opt.shiftwidth = 4
-opt.tabstop = 4
-opt.softtabstop = 4
+vim.o.expandtab = true
+vim.o.shiftwidth = 4
+vim.o.tabstop = 4
+vim.o.softtabstop = 4
 
-opt.smartindent = true
-opt.autoindent = true
+vim.o.smartindent = true
+vim.o.autoindent = true
 
 -- =========================
 -- Search
 -- =========================
 
-opt.ignorecase = true
-opt.smartcase = true
+vim.o.ignorecase = true
+vim.o.smartcase = true
 
-opt.incsearch = true
-opt.hlsearch = true
+vim.o.incsearch = true
+vim.o.hlsearch = true
 
 -- =========================
 -- Editing
 -- =========================
 
-opt.wrap = false
-opt.linebreak = true
+vim.o.wrap = false
+vim.o.linebreak = true
 
-opt.backspace = { "indent", "eol", "start" }
+vim.o.backspace = { "indent", "eol", "start" }
 
-opt.swapfile = false
-opt.backup = false
-opt.writebackup = false
+vim.o.swapfile = false
+vim.o.backup = false
+vim.o.writebackup = false
 
-opt.undofile = true
-opt.undolevels = 10000
+vim.o.undofile = true
+vim.o.undolevels = 10000
 
-opt.updatetime = 250
+vim.o.updatetime = 250
 
 -- =========================
 -- Completion
@@ -85,52 +85,52 @@ opt.completeopt = {
 	"noselect",
 }
 
-opt.pumheight = 10
+vim.o.pumheight = 10
 
 -- =========================
 -- Splits
 -- =========================
 
-opt.splitright = true
-opt.splitbelow = true
+vim.o.splitright = true
+vim.o.splitbelow = true
 
 -- =========================
 -- Folding
 -- =========================
 
-opt.foldmethod = "syntax"
-opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
-opt.foldenable = true
-opt.foldlevel = 99
-opt.foldlevelstart = 99
+vim.o.foldmethod = "syntax"
+vim.o.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+vim.o.foldenable = true
+vim.o.foldlevel = 99
+vim.o.foldlevelstart = 99
 
 -- =========================
 -- Performance
 -- =========================
 
-opt.timeout = true
-opt.timeoutlen = 400
+vim.o.timeout = true
+vim.o.timeoutlen = 400
 
 -- =========================
 -- Files
 -- =========================
 
-opt.fileformats = { "unix", "dos" }
-opt.autoread = true
+vim.o.fileformats = { "unix", "dos" }
+vim.o.autoread = true
 
 -- =========================
 -- Wildmenu
 -- =========================
 
-opt.wildmode = { "longest:full", "full" }
-opt.wildmenu = true
+vim.o.wildmode = { "longest:full", "full" }
+vim.o.wildmenu = true
 
 -- =========================
 -- List characters
 -- =========================
 
-opt.list = true
-opt.listchars = {
+vim.o.list = true
+vim.o.listchars = {
 	tab = "→ ",
 	trail = "·",
 	nbsp = "␣",
