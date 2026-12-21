@@ -261,7 +261,7 @@ sudo apt install shfmt
 
 ### sql file
 
-`go install github.com/sqls-server/sqls@latest`
+- lsp [sqls](https://github.com/sqls-server/sqls)
 
 ### json file
 
