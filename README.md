@@ -4,7 +4,7 @@
 
 ```bash
 sudo apt update && sudo apt upgrade -y
-sudo apt update && sudo apt install build-essential wget curl git tmux python3 unzip
+sudo apt update && sudo apt install build-essential xclip wget curl git tmux python3 unzip
 ```
 
 ## Install from source and use binary
